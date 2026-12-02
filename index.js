@@ -98,8 +98,9 @@ Object.assign(pluginTjwBase.configs, {
           after: true
         }
       ],
-      // Curly braces start and end should match in a sane way.
+      // [] and {} start and end should match in a sane way.
       // Replaces deprecated @stylistic/js/object-curly-spacing:[error,always]
+      // Also enforces spacing on single and multi-line arrays/objects.
       '@stylistic/js/list-style': [
         'error',
         {
